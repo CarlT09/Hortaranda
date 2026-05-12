@@ -1,0 +1,966 @@
+body {
+    font-family: "Jost", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+
+header {
+    background-color: #4c773e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+
+}
+
+#divheader {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+main {margin-top: auto}
+
+footer {
+    background-color: #4c773e;
+    margin-top: 5rem;
+}
+
+#meowmeow p {
+    color: white;
+    font-size: 1rem
+}
+#abc p {
+    color: white;
+    font-size: 0.8rem
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h2 {
+    padding-top: 0.5rem;
+    color: white;
+    font-size: 1rem;
+}
+
+#imglogo {
+    height: 3rem;
+}
+
+h3 {
+    color: black;
+}
+
+#abc {
+
+    font-size: 0.5rem;
+}
+
+#imglogofooter {
+    height: 2rem;
+
+}
+
+.elemento_formulario div {
+    margin-bottom: 10px;
+}
+
+.elemento_formulario label {
+    margin-left: 5px;
+}
+.elemento_formulario {
+    padding: 1rem 0 1rem 0;
+}
+.branco {
+    color: white;
+}
+label {
+    color: white;
+}
+
+#formulario {
+
+
+    display: none;
+    width: 100vw;
+    height: 100vh;
+    background-color: #0a3622;
+    z-index:1001;
+    opacity:1;
+
+}
+#overlayforms {
+    display: none;
+}
+
+#close-btn {
+    text-align: right;
+    padding-top: 0.5rem;
+    padding-right: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+#formulario .labelnumber{
+    display: block ;
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+#formulario .labelradio {
+    font-size: 1rem;
+    color: white;
+
+}
+#sustentabilidade {
+    padding-top: 20px;
+
+}
+#marg-button-form {
+    margin-top: 50px;
+}
+.no-scroll {
+    overflow: hidden;
+}
+#background_escuro {
+    display: none;
+    background-color: black;
+    opacity: 0.5;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+#formulario {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+{
+
+    margin-bottom: 5vh;
+
+}
+
+#close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+}
+.overlay-background {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+}
+
+#sexaohome {
+    margin-top: 3.5rem;
+    z-index: 5;
+    padding-left: 4vw;
+    padding-right: 4vw;
+}
+
+.textoartigo {
+    font-size: 18px;
+
+}
+
+.tituloartigo {
+    font-size: 25px;
+
+}
+
+.tipo_texto {
+
+    color: white;
+    width: 100%;
+    padding: 6px;
+    font-size: 1rem;
+    border: 2px solid white;
+    background: transparent;
+    border-radius: 10px;
+    outline: none;
+
+
+
+}
+
+#videoinicial {
+
+    height: 80vh;
+
+    background-image: url('../img/balcony-garden-1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius:0 0 76px 76px;
+    box-shadow: 0 4px 72.5px 52px rgba(0, 0, 0, 0.25);
+
+
+}
+
+.artigos_homepage {
+    margin-bottom: 0.5rem;
+}
+
+#butaoform {
+    left: 42vw ;
+    bottom: 50px;
+    align-content:center;
+}
+
+#butaoformi {
+    background-color: #4c773e;
+    border: 2px white solid;
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 12px;
+}
+
+#butaoformi:hover{
+    background-color: #4CAF50;
+;
+}
+
+#mainperfil {
+    margin-top: 5vh;
+    min-height: 81vh;
+
+}
+
+#abrir-formulario {
+    background-color: #4c773e;
+    border: 2px white solid;
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 12px;
+}
+#abrir-formulario:hover {
+    background-color: #4CAF50;
+;
+}
+#butaoeliminarultima{
+    background-color: #D22B2B;
+    border: 2px white solid;
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 12px;
+}
+#butaoeliminarultima:hover {
+    background-color: #EE4B2B;
+;
+}
+#butaoeliminartodas{
+    background-color: #D22B2B;
+    border: 2px white solid;
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 12px;
+}
+#butaoeliminartodas:hover {
+    background-color: #EE4B2B;
+;
+}
+
+#titulosimul {
+
+    left: 50%;
+    transform: translate(-50%);
+
+
+    top: 5vh;
+
+}
+
+.quadradoimagem {
+
+    height: 120px
+
+
+
+}
+
+#simuladortitulo {
+
+    font-size: 50px;
+
+}
+
+#imagensteclas {
+
+    left: 50%;
+    transform: translate(-50%);
+
+
+    top: 55vh;
+
+}
+
+#teclas {
+
+    width: 350px
+
+}
+
+#titulo_site {
+    top: 150px;
+    position: relative;
+    display: block;
+    box-shadow: inset 0 4px 72.5px 52px rgba(0, 0, 0, 0.5);
+    border-radius: 30px;
+
+
+}
+
+
+#varanda {
+
+    position: relative;
+    overflow: hidden;
+    top: 20rem;
+    /* width: 900px;
+     height: 200px;*/
+    display: block;
+    background-image: url("../img/varandachao.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+
+}
+/* MARY E LEO*/
+#butaoprimavera_marileo {
+
+    position: fixed;
+    right: 9px;
+    top: 70px;
+
+
+}
+
+#butaoverao_marileo {
+
+    position: fixed;
+    right: 151px;
+    top: 70px;
+
+}
+
+#butaooutono_marileo {
+
+    position: fixed;
+    right: 104px;
+    top: 70px;
+}
+
+#butaoinverno_marileo {
+
+    position: fixed;
+    right: 57px;
+    top: 70px;
+}
+
+.butaoestacao_marileo {
+    width: 40px;
+    height: 40px;
+    z-index: 999;
+}
+
+
+/* MARY E LEO*/
+#pagina_primavera h1{
+    margin-left: 30px;
+
+}
+#pagina_primavera{
+
+    z-index: 2;
+}
+#pagina_primavera img{
+    float: right;
+}
+
+
+
+#pagina_verao{
+    z-index: 2;
+}
+
+#pagina_verao img{
+    float: right;
+}
+#pagina_verao h1{
+    margin-left: 30px;
+}
+
+
+#pagina_outono{
+    z-index: 2;
+}
+#pagina_outono img{
+    float: right;
+}
+#pagina_outono h1{
+    margin-left: 30px;
+}
+
+
+#pagina_inverno{
+    z-index: 2;
+}
+
+#pagina_inverno img{
+    float: right;
+}
+
+#pagina_inverno h1{
+    margin-left: 30px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: transparent;
+    align-items: stretch;
+}
+
+
+
+.card {
+    width: 200px; /* Tamanho fixo dos cards */
+    min-height: 350px; /* Altura mínima para evitar cards muito pequenos */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column; /* Empilhar os elementos de forma vertical */
+    flex-shrink: 0; /* Impede que o card encolha para além de seu tamanho mínimo */
+    flex-grow: 0;
+
+}
+
+.card-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Distribui o conteúdo verticalmente entre topo e fundo */
+    align-items: center; /* Alinha itens no centro horizontalmente */
+    padding: 15px;
+    text-align: center;
+    flex-grow: 1; /* Permite que o conteúdo ocupe o máximo de espaço possível */
+    flex-shrink: 0;
+}
+
+.card-titulo {
+    text-align: left;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.card-descricao {
+    text-align: left;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.card-botao {
+    padding: 10px 15px;
+    background-color: #4c773e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    width: 80%; /* Largura do botão */
+    height: 45px; /* Altura do botão */
+    margin: 0 auto; /* Centraliza o botão horizontalmente */
+    display: flex;
+    align-items: center; /* Alinha o texto do botão verticalmente */
+    justify-content: center;
+}
+
+.card-botao:hover {
+    background-color: #0f5132;
+}
+#butaoprimavera{
+
+    position: fixed;
+    right: 9px;
+    top: 70px;
+
+
+}
+
+#butaoverao{
+
+    position: fixed;
+    right: 151px;
+    top: 70px;
+
+}
+
+#butaooutono{
+
+    position: fixed;
+    right: 104px;
+    top: 70px;
+}
+
+#butaoinverno{
+
+    position: fixed;
+    right: 57px;
+    top: 70px;
+}
+
+.butaoestacao{
+    width: 40px;
+    height: 40px;
+    z-index: 999;
+}
+
+
+/* MARY E LEO*/
+#pagina_receitas{
+    background-image:   url("../img/receitas_fundo2.jpeg");
+    text-align: center;
+    align-items: center;
+}
+
+#pagina_receitas h1 {
+    color: white;
+    background-color: rgba(76, 119, 62, 0.8);
+    margin-top: 20px;
+    text-align: center;
+}
+
+#pagina_inverno h1{
+    margin-top: 20px;
+    text-align: center;
+    background-color: rgba(76, 119, 62, 0.8);
+    color: white;
+
+}
+#pagina_verao h1{
+    margin-top: 20px;
+    text-align: center;
+    background-color: rgba(76, 119, 62, 0.8);
+    color: white;
+
+}
+
+#pagina_outono h1{
+    margin-top: 20px;
+    text-align: center;
+    background-color: rgba(76, 119, 62, 0.8);
+    color: white;
+
+}
+
+#pagina_primavera h1{
+    margin-top: 20px;
+    text-align: center;
+    background-color: rgba(76, 119, 62, 0.8);
+    color: white;
+
+}
+
+#video-container{
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom:20px;
+}
+
+#pagina_receitas .card {
+    width: 200px;             /* Tamanho fixo dos cards */
+    min-height: 200px;        /* Altura mínima para evitar cards muito pequenos */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;   /* Empilhar os elementos de forma vertical */
+    flex-shrink: 0;           /* Impede que o card encolha para além de seu tamanho mínimo */
+    flex-grow: 0;
+    margin: 0 auto;           /* Centraliza o card na horizontal */
+}
+
+#pagina_receitas .card-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+#pagina_receitas .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+#pagina_receitas .card-titulo {
+    text-align: left;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#pagina_receitas .card-descricao {
+    text-align: left;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+#pagina_receitas .card-botao {
+    padding: 10px 15px;
+    background-color: #4c773e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    width: 80%;
+    height: 45px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#pagina_receitas .card-botao:hover {
+    background-color: #0f5132;
+}
+
+/* MARY E LEO*/
+
+#butaosim {
+    position: fixed;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, 50%); /* Centraliza no meio da tela */
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+#overlaysim {
+    z-index: 2000;
+}
+
+.overlaysimul {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.quadradito {
+    background: white;
+    padding: 30px ;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+
+
+    padding-right: 300px;
+}
+
+.titulosim {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.slider-container {
+    margin: 20px 0;
+}
+
+.slider-container label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+input[type="range"] {
+    width: 100%;
+    appearance: none;
+    background: #ddd;
+    height: 6px;
+    border-radius: 5px;
+    outline: none;
+    margin: 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #666;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.horta-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.horta-options button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ddd;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+
+.horta-options button:hover {
+    background-color: #bbb;
+}
+
+.add-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.add-button:hover {
+    background-color: #45a049;
+}
+
+.close-button {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.close-button:hover {
+    background-color: #e60000;
+}
+
+#overlaysimulador {
+    display: none;
+}
+
+
+#preview-container {
+
+    position: absolute;
+
+    left: 58vw;
+    top: 40vh;
+}
+
+#preview-image {
+    width: 50px;
+}
+
+.butaoprimavera{
+
+    position: absolute;
+    right: 9px;
+    top: 30px;
+
+
+}
+
+.butaoverao{
+
+    position: absolute;
+    right: 151px;
+    top: 30px;
+
+
+}
+
+.butaooutono{
+
+    position: absolute;
+    right: 104px;
+    top: 30px;
+
+
+}
+
+.butaoinverno{
+
+    position: absolute;
+    right: 57px;
+    top: 30px;
+
+
+
+}
+
+.butaoestacao{
+    width: 40px;
+    height: 40px;
+
+
+}
+
+#perfil-butao-adicionarhorta {
+
+    border-radius: 100%;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+    align-items: center;
+    color: white;
+    background-color:#4c773e;
+    border: white;
+
+}
+
+#perfil-emojiimg {
+
+    width: 100px;
+    height: 100px;
+
+
+
+}
+.horta {
+    position: absolute;
+}
+
+#antesvaranda {
+    height: 81vh;
+}
+
+/* perfil */
+#areadecards {
+    max-width: 100%;
+    overflow-x: auto; /* Adiciona rolagem horizontal opcional */
+}
+
+#areadecards img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+#perfil-titulo {
+
+    margin-bottom: 3vh;
+
+
+}
+
+#perfil-minhashortas {
+    margin-top: 3vh;
+}
+
+#linkperfilprasimulador {
+    margin-top: 5vh;
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+#asminhashortas {
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+
+#quaosustentavel {
+    margin-bottom: 2vh;
+}
+
+#areadecards .card {
+    min-height: 350px; /* Aumenta a altura mínima dos cards */
+}
+/* barra de progresso */
+#progress-container {
+    position: relative;
+    width: 100%; /* Faz a barra de progresso ocupar toda a largura da página */
+    height: 40px; /* A altura da barra */
+}
+
+#perfil-progress {
+    width: 100%; /* Barra ocupa toda a largura do contêiner */
+    height: 40px; /* A altura da barra de progresso */
+    background-color: #f1f1f1; /* Cor de fundo da barra */
+    border-radius: 20px; /* Arredonda os cantos da barra */
+    border: 1px solid #ccc; /* Borda suave ao redor da barra */
+    -webkit-appearance: none; /* Remove o estilo padrão no Chrome e Safari */
+    appearance: none; /* Remove o estilo padrão nos navegadores */
+    transition: value 0.5s ease-in-out; /* Animação suave quando o valor da barra mudar */
+}
+
+#perfil-progress::-webkit-progress-value {
+    background-color: #4caf50; /* Verde (cor do preenchimento) */
+    border-radius: 20px; /* Arredonda os cantos do preenchimento */
+}
+
+#perfil-progress::-webkit-progress-bar {
+    background-color: #f1f1f1; /* Cor de fundo da barra */
+    border-radius: 20px; /* Arredonda os cantos da barra */
+}
+
+#perfil-progress::-moz-progress-bar {
+    background-color: #4caf50; /* Verde (cor do preenchimento) */
+    border-radius: 20px; /* Arredonda os cantos do preenchimento */
+}
+
+/* Estilo para o texto da porcentagem */
+.percentagem-text {
+    position: absolute;
+    top: 50%; /* Posiciona o texto no centro verticalmente */
+    left: 50%; /* Posiciona o texto no centro horizontalmente */
+    transform: translate(-50%, -50%); /* Ajusta para centralizar perfeitamente */
+    font-weight: bold;
+    color: #333; /* Cor do texto */
+}
+
+#perfil-titulo

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <title>Hortaranda</title>
+    <link rel="icon" href="../img/hortarandaicon.png" type="image/png">
+    <link rel="stylesheet" href="../css_nosso/bootstrap-5.3.3-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css_nosso/estilos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div id="background_escuro"></div>
+<div id="formulario" class="container ">
+    <div class="container">
+        <div id="close-btn">&times;</div>
+        <div class="text-white">
+            <h1>Formulário</h1>
+            <p>Este formulário serve para obtermos as informações necessárias para o funcionamento correto deste website e para avaliar a sua sustentabilidade</p>
+        </div>
+
+
+        <form id="formulario-respostas">
+
+            <h3 class="branco">A sua varanda</h3>
+
+            <div class="elemento_formulario">
+                <label class="labelnumber" for="comprimento_varanda">Qual o comprimento da sua varanda em centímetros?</label>
+                <input class="tipo_texto" type="number" id="comprimento_varanda">
+            </div>
+            <div class="elemento_formulario">
+                <label class="labelnumber" for="largura_varanda">Qual a largura da sua varanda em centimetros?</label>
+                <input class="tipo_texto" type="number" id="largura_varanda">
+            </div>
+            <div id="sustentabilidade">
+                <h3 class="py-2, branco">Sustentabilidade</h3>
+                <div class="row d-flex justify-content-between">
+                    <div class="elemento_formulario col-5">
+                        <label>Realiza compostagem?</label>
+                        <div>
+                            <input type="radio" id="compostagem_sim" name="compostagem" value="Sim">
+                            <label class="labelradio" for="compostagem_sim">Sim</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="compostagem_nao" name="compostagem" value="Não">
+                            <label class="labelradio" for="compostagem_nao">Não</label>
+                        </div>
+                    </div>
+                    <div class="elemento_formulario col-5">
+                        <label>Utiliza ou utilizaria água reaproveitada para regar as plantas?</label>
+                        <div>
+                            <input type="radio" id="agua_sim" name="agua" value="Sim">
+                            <label class="labelradio" for="agua_sim">Sim</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="agua_nao" name="agua" value="Não">
+                            <label class="labelradio" for="agua_nao">Não</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="row d-flex justify-content-between">
+                    <div class="elemento_formulario col-5">
+                        <label>Costuma comprar as suas hortícolas em supermercados ou produção local?</label>
+                        <div>
+                            <input type="radio" id="horticolas_supermercado" name="horticolas" value="Supermercado">
+                            <label class="labelradio" for="horticolas_supermercado">Supermercado</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="horticolas_local" name="horticolas" value="Produção Local">
+                            <label class="labelradio" for="horticolas_local">Produção Local</label>
+                        </div>
+                    </div>
+                    <div class="elemento_formulario col-5">
+                        <label>Utilizarias fertilizantes químicos?</label>
+                        <div>
+                            <input type="radio" id="fertilizantes_sim" name="fertilizantes" value="Sim">
+                            <label class="labelradio" for="fertilizantes_sim">Sim</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="fertilizantes_nao" name="fertilizantes" value="Não">
+                            <label class="labelradio" for="fertilizantes_nao">Não</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="row d-flex justify-content-between">
+                    <div class="elemento_formulario col-5">
+                        <label>Você utiliza/vai utilizar sementes orgânicas para plantar suas hortícolas?</label>
+                        <div>
+                            <input type="radio" id="sementes_sim" name="sementes" value="Sim">
+                            <label class="labelradio" for="sementes_sim">Sim</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="sementes_nao" name="sementes" value="Não">
+                            <label class="labelradio" for="sementes_nao">Não</label>
+                        </div>
+                    </div>
+
+                    <div class="elemento_formulario col-5">
+                        <label>Tem o hábito de planear suas compras para evitar desperdício de alimentos?</label>
+                        <div>
+                            <input type="radio" id="planejamento_sim" name="planejamento" value="Sim">
+                            <label class="labelradio" for="planejamento_sim">Sim</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="planejamento_nao" name="planejamento" value="Não">
+                            <label class="labelradio" for="planejamento_nao">Não</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="marg-button-form" class="elemento_formulario d-grid">
+
+                <button type="submit" id="submissao_formulario" class="btn btn-success">Submeter formulario</button>
+
+            </div>
+
+
+        </form>
+    </div>
+</div>
+
+<header>
+
+    <div id="divheader" class="container">
+
+        <h2><a href="receitas.html">Receitas</a></h2>
+        <h2><a href="simulador.html">Simulador</a></h2>
+
+        <div id="div_logo" class="d-flex justify-content-center">
+            <a href="homepage.html"><img id="imglogo" src="../img/HortarandaLogo.jpg" alt="logo"></a>
+        </div>
+
+        <h2><a href="perfil.html">Perfil</a></h2>
+        <h2><a href="calendario.html">Calendário</a></h2>
+
+    </div>
+</header>
+<main>
+
+    <div id="videoinicial" class="position-relative">
+
+        <div id="titulo_site" class="text-center justify-content-center container">
+            <h1 class="text-white fw-bolder fs-1 titi">Bem-vindo à Hortaranda</h1>
+            <p class="text-white fw-bold fs-3 titi">um simulador virtual que te ajuda a ser sustentável</p>
+        </div>
+
+        <div id="butaoform" class="position-absolute justify-content-center">
+            <button type="button"  id="abrir-formulario" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#myModal">
+                Preencher formulário
+            </button>
+        </div>
+
+    </div>
+
+    <section id="sexaohome" class="container">
+        <article class="row d-flex justify-content-between py-2">
+            <div class="col-6">
+                <h4 class="tituloartigo">Porquê fazer o formulário?</h4>
+                <p class="textoartigo">O nosso formulário foi desenvolvido para conhecer melhor as suas necessidades e o espaço disponível, permitindo que o simulador crie a solução ideal para a sua horta. Com base nas suas respostas, conseguimos sugerir as melhores opções de cultivo, práticas sustentáveis e recursos adaptados ao seu estilo de vida, tornando o processo mais simples e eficaz.</p>
+            </div>
+
+            <img class="col-4" src="../img/Novo-formulario-de-referencia-demanda-atencao-01.png">
+
+        </article>
+        <article class="row d-flex justify-content-between py-2 my-2" >
+
+            <img class="col-4" src="../img/pqsustentavel.jpg">
+            <div class="col-6">
+                <h4 class="text-end tituloartigo">Porquê ser sustentável?</h4>
+                <p class="textoartigo">Ser sustentável é contribuir para um futuro melhor, reduzindo o impacto ambiental e preservando os recursos naturais. Com pequenas mudanças nos hábitos diários, é possível diminuir o desperdício, economizar dinheiro e promover um estilo de vida mais saudável e equilibrado. A sustentabilidade beneficia não só o planeta, mas também as gerações futuras.</p>
+            </div>
+        </article>
+        <article class="row d-flex justify-content-between py-2">
+            <div class="col-6">
+                <h4 class="tituloartigo">Quem somos?</h4>
+                <p class="textoartigo">Somos um website dedicado a ajudar quem vive na cidade a adotar um estilo de vida mais sustentável a nível alimentar. O nosso objetivo é apoiar na criação de hortas e plantações no espaço disponível, como varandas ou pequenos recantos do lar, tornando a sustentabilidade acessível a todos, mesmo em apartamentos.</p>
+            </div>
+            <img class="col-4" src="../img/amiguihos.jpg">
+        </article>
+            <article class="row d-flex justify-content-between py-2 my-2" >
+
+                <img class="col-4" src="../img/imgSIMULADOR.png">
+                <div class="col-6">
+                    <h4 class="text-end tituloartigo">O que é o simulador?</h4>
+                    <p class="textoartigo">O simulador de varanda permite criar uma varanda virtual onde se pode montar hortas, seja para plantar vegetais OU ervas aromáticas O utilizador escolhe o espaço disponível, organiza as plantas e simula como seria ter uma horta na varanda real. Dá para ajustar condições A disposição dos vasos e o tamanho de varanda, ajudando quem quer aproveitar espaços pequenos para cultivar o que quiser em casa.
+
+                        </p>
+                </div>
+            </article>
+            <article class="row d-flex justify-content-between py-2">
+                <div class="col-6">
+                    <h4 class="tituloartigo">O que é o perfil?</h4>
+                    <p class="textoartigo">A página de perfil no simulador é o espaço onde cada utilizador pode acompanhar o seu impacto sustentável e as hortas que tem em andamento. No topo, aparece uma representação do teu nível de sustentabilidade, que reflete as tuas respostas do formulário. Logo abaixo, há um resumo organizado das plantas que tens em cada horta. É uma forma simples e intuitiva de veres o que já alcançaste e de planeares o que queres cultivar a seguir.</p>
+                </div>
+                <img class="col-4" src="../img/imgPERFIL.png">
+            </article>
+                <article class="row d-flex justify-content-between py-2 my-2" >
+
+                    <img class="col-4" src="../img/imgCALENDARIO.png">
+                    <div class="col-6">
+                        <h4 class="text-end tituloartigo">O que é o calendário?</h4>
+                        <p class="textoartigo">O calendário é uma página prática onde podes ver o que plantar em cada estação do ano e até em cada mês, dependendo do que é mais adequado ao clima e ao tipo de planta. A ideia é ajudar-te a planear as tuas hortas com base no momento certo para cada cultura. Por exemplo, no inverno, aparecem sugestões de plantas mais resistentes ao frio, enquanto na primavera encontras dicas para vegetais que prosperam com temperaturas mais amenas. Tudo está organizado de forma simples, para que possas rapidamente saber o que plantar em qualquer altura do ano e garantir que as tuas hortas sejam produtivas e saudáveis.</p>
+                    </div>
+                </article>
+                <article class="row d-flex justify-content-between py-2">
+                    <div class="col-6">
+                        <h4 class="tituloartigo">O que são as receitas?</h4>
+                        <p class="textoartigo">A página de receitas é onde podes encontrar sugestões culinárias organizadas pelas estações do ano, aproveitando ao máximo o que está em alta no momento. Cada estação tem receitas que utilizam ingredientes típicos dessa época, muitos dos quais podes cultivar nas tuas hortas. Assim, além de cultivar, podes aprender a cozinhar de forma sazonal, aproveitando produtos frescos e sustentáveis. É uma forma de ligar a tua horta ao teu prato!</p>
+                    </div>
+                    <img class="col-4" src="../img/imgRECEITAS.png">
+
+        </article>
+
+
+    </section>
+
+</main>
+
+<footer class="py-3">
+
+    <div id="divfooter" class="container">
+        <div id="abc" class="text-center">
+            <p class="d-inline">© 2024 | Direitos Reservados | Universidade de Aveiro, Aveiro, Portugal.</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+<script src="../js/JS_homepage.js"></script>
+</html>
